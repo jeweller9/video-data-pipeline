@@ -1,0 +1,105 @@
+{
+  "sha256": "06e7ae4c5b3b12cbf502a7c965b3c5eeb624e93d0e7a3500ac8d6d7c39b981d4",
+  "url": "https://download.pytorch.org/tutorial/pexelscom_pavel_danilyuk_basketball_hd.mp4",
+  "records": [
+    {
+      "clip_id": 0,
+      "start_s": 2.8
+    },
+    {
+      "clip_id": 1,
+      "start_s": 2.895652173913043
+    },
+    {
+      "clip_id": 2,
+      "start_s": 2.9913043478260866
+    },
+    {
+      "clip_id": 3,
+      "start_s": 3.0869565217391304
+    },
+    {
+      "clip_id": 4,
+      "start_s": 3.1826086956521737
+    },
+    {
+      "clip_id": 5,
+      "start_s": 3.278260869565217
+    },
+    {
+      "clip_id": 6,
+      "start_s": 3.373913043478261
+    },
+    {
+      "clip_id": 7,
+      "start_s": 3.4695652173913043
+    },
+    {
+      "clip_id": 8,
+      "start_s": 3.5652173913043477
+    },
+    {
+      "clip_id": 9,
+      "start_s": 3.660869565217391
+    },
+    {
+      "clip_id": 10,
+      "start_s": 3.7565217391304344
+    },
+    {
+      "clip_id": 11,
+      "start_s": 3.8521739130434782
+    },
+    {
+      "clip_id": 12,
+      "start_s": 3.9478260869565216
+    },
+    {
+      "clip_id": 13,
+      "start_s": 4.0434782608695645
+    },
+    {
+      "clip_id": 14,
+      "start_s": 4.139130434782609
+    },
+    {
+      "clip_id": 15,
+      "start_s": 4.234782608695652
+    },
+    {
+      "clip_id": 16,
+      "start_s": 4.3304347826086955
+    },
+    {
+      "clip_id": 17,
+      "start_s": 4.426086956521739
+    },
+    {
+      "clip_id": 18,
+      "start_s": 4.521739130434782
+    },
+    {
+      "clip_id": 19,
+      "start_s": 4.6173913043478265
+    },
+    {
+      "clip_id": 20,
+      "start_s": 4.71304347826087
+    },
+    {
+      "clip_id": 21,
+      "start_s": 4.808695652173913
+    },
+    {
+      "clip_id": 22,
+      "start_s": 4.904347826086957
+    },
+    {
+      "clip_id": 23,
+      "start_s": 5.0
+    }
+  ],
+  "clip_count": 16,
+  "step_s": 0.125,
+  "size": 112
+}

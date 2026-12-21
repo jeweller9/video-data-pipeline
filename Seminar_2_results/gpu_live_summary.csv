@@ -1,0 +1,5 @@
+sources,capacity,completed,dropped,age_p95_ms,release_windows
+1,0,37,0,34.689401,6
+1,2,37,0,34.688358,6
+4,0,148,0,36.846245,24
+4,2,74,74,37.571472,12

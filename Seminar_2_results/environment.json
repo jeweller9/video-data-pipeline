@@ -1,0 +1,9 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "torch": "2.14.1+cu130",
+  "av": "19.1.0",
+  "numpy": "2.4.6",
+  "cuda_available": true,
+  "torch_threads": 1
+}
