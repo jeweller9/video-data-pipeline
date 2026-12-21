@@ -3,7 +3,8 @@
 Подготовка видеоклипов, согласованные преобразования и измерение производительности DataLoader.
 
 - **Ноутбук:** [Seminar_2_Video_Data.ipynb](Seminar_2_Video_Data.ipynb)
-- **Код, графики и замеры:** [Seminar_2_results/](Seminar_2_results/)
+- **Код:** [src/](src/)
+- **Графики и замеры:** [results/](results/)
 
 ## Запуск
 
